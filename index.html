@@ -2,7 +2,7 @@
 <html lang="ja">
 <head>
 <meta charset="utf-8">
-<title>投資の通信簿 — 入出金を除いた、本当の運用成績</title>
+<title>投資の通信簿 — 総額を入れるだけで、インデックスとの勝ち負けが分かる</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@500;700&display=swap">
 <style>
@@ -27,13 +27,13 @@ body{margin:0}*{box-sizing:border-box}img{height:auto}@media(max-width:640px){.h
   <section style="background: #F5F7FB">
     <div style="max-width: 1120px; margin: 0 auto; padding: 58px 24px 46px; display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(300px, 0.85fr); gap: 46px; align-items: start" class="hero-layout">
       <div>
-        <p style="margin: 0 0 14px; font-size: 15px; font-weight: 700; color: #B58A2B; letter-spacing: 0.08em">入出金を除いた、本当の運用成績</p>
+        <p style="margin: 0 0 14px; font-size: 15px; font-weight: 700; color: #B58A2B; letter-spacing: 0.08em">総額を入れるだけの、投資の成績表</p>
         <h1 style="margin: 0; font-family: 'Noto Serif JP', serif; font-size: clamp(32px,3.5vw,42px); line-height: 1.42; font-weight: 700; color: #1C2A5A; letter-spacing: 0.01em; text-wrap: balance" class="hero-title">あなたの投資、<span style="color:#B58A2B">インデックスに勝っていますか？</span></h1>
-        <p style="margin: 20px 0 0; font-size: 16px; color: #3C4560; max-width: 36em">複数の証券口座をまとめて記録。入出金の影響を除いた運用成績を、市場指数と同じ期間で比較できます。口座連携は不要。スクショから金額を選ぶだけ。</p>
+        <p style="margin: 20px 0 0; font-size: 16px; color: #3C4560; max-width: 36em">口座はつながない。複数口座の総額を入れるだけ。入出金を除いた本当の成績を、オルカンやS&amp;P500と同じ期間で比べます。</p>
         <div class="hero-points" aria-label="3つの特長" style="display:flex;flex-wrap:wrap;gap:10px;margin-top:26px">
-          <span class="hero-point">スクショで簡単記録</span>
           <span class="hero-point">口座連携不要</span>
-          <span class="hero-point">最大3指数と比較</span>
+          <span class="hero-point">スクショで総額を記録</span>
+          <span class="hero-point">指数との差がひと目で</span>
         </div>
         <div style="margin-top: 26px; display: flex; align-items: center; gap: 16px; flex-wrap: wrap">
           <span style="background:#1C2A5A;color:#FFFFFF;font-size:15px;font-weight:700;padding:16px 28px;border-radius:999px">iPhone版 公開準備中</span>
@@ -49,7 +49,7 @@ body{margin:0}*{box-sizing:border-box}img{height:auto}@media(max-width:640px){.h
     </div>
   </section>  <section id="features" class="feature-section" style="max-width: 1120px; margin: 0 auto; padding: 72px 24px 36px">
     <p style="margin: 0 0 12px; font-size: 14px; font-weight: 700; color: #B58A2B; letter-spacing: 0.08em; text-align: center">機能</p>
-    <h2 style="margin: 0 0 56px; font-family: 'Noto Serif JP', serif; font-size: 32px; line-height: 1.4; color: #1C2A5A; text-align: center">口座連携なしで、<br>かんたん記録。</h2>
+    <h2 style="margin: 0 0 56px; font-family: 'Noto Serif JP', serif; font-size: 32px; line-height: 1.4; color: #1C2A5A; text-align: center">明細はいらない。<br>総額だけで、成績が分かる。</h2>
 
     <div style="padding: 48px 0 24px">
       <div style="max-width: 720px">
@@ -70,8 +70,8 @@ body{margin:0}*{box-sizing:border-box}img{height:auto}@media(max-width:640px){.h
     <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 48px; align-items: center; padding: 24px 0 48px; border-bottom: 1px solid #E6EAF2">
       <div>
         
-        <h3 style="margin: 0; font-size: 24px; color: #1C2A5A">あなたの成績を、指数と比較。</h3>
-        <p style="margin: 14px 0 0; font-size: 15px; color: #3C4560">あなたの運用成績（TWR）と比較指数を、同じ始点から同じ終点まで。開始日を変えれば「あの日から今日まで」の勝ち負けがすぐ分かります。グラフは期間の始点を100にそろえた線です。</p>
+        <h3 style="margin: 0; font-size: 24px; color: #1C2A5A">見るのは、指数より上か下か。</h3>
+        <p style="margin: 14px 0 0; font-size: 15px; color: #3C4560">あなたの運用成績（TWR）と比較指数を、同じ始点から同じ終点まで並べます。細かな数字を追うより、まずは指数に勝っているか、負けているか。開始日を変えれば「あの日から今日まで」の勝ち負けがすぐ分かります。グラフは期間の始点を100にそろえた線です。</p>
         <div class="twr-editorial">
           <p class="twr-eyebrow">TWR｜時間加重収益率</p>
           <h4>入金で増えた20万円は、<br>運用の利益ではない。</h4>
@@ -164,6 +164,8 @@ body{margin:0}*{box-sizing:border-box}img{height:auto}@media(max-width:640px){.h
         <details style="background:white;padding:18px 22px;border:1px solid #E1E5ED;border-radius:12px"><summary style="font-weight:700;color:#1C2A5A;cursor:pointer">証券口座との連携は必要ですか？</summary><p style="margin-bottom:0;color:#3C4560">必要ありません。証券アプリの画面をスクリーンショットで読み取り、金額を選択して記録できます。</p></details>
         <details style="background:white;padding:18px 22px;border:1px solid #E1E5ED;border-radius:12px"><summary style="font-weight:700;color:#1C2A5A;cursor:pointer">複数の口座をまとめられますか？</summary><p style="margin-bottom:0;color:#3C4560">はい。複数のスクリーンショットから金額を選び、合算して記録できます。</p></details>
         <details style="background:white;padding:18px 22px;border:1px solid #E1E5ED;border-radius:12px"><summary style="font-weight:700;color:#1C2A5A;cursor:pointer">入金や積立があった場合はどうしますか？</summary><p style="margin-bottom:0;color:#3C4560">資産額の記録とは別に、入出金も記録してください。入出金を反映することで、運用成績を市場指数と比較しやすくなります。</p></details>
+        <details style="background:white;padding:18px 22px;border:1px solid #E1E5ED;border-radius:12px"><summary style="font-weight:700;color:#1C2A5A;cursor:pointer">銘柄ごとの売買や配当まで記録する必要はありますか？</summary><p style="margin-bottom:0;color:#3C4560">ありません。記録するのは口座の総額と入出金だけです。売買の損益や配当は、すべて総額に含まれています。1円単位の明細ではなく、期間ごとに「指数より上か下か」を確かめる成績表です。</p></details>
+        <details style="background:white;padding:18px 22px;border:1px solid #E1E5ED;border-radius:12px"><summary style="font-weight:700;color:#1C2A5A;cursor:pointer">税金や手数料は計算に入りますか？</summary><p style="margin-bottom:0;color:#3C4560">入ります。証券口座の総額には、支払った売買手数料や、売却時に差し引かれた税金がすでに反映されています。コストを払ったあとの「実際に増えたお金」で指数と比べるので、手元に残る成績がそのまま分かります。新NISA口座なら売却益に税金はかからず、国内株の売買手数料を無料にしているネット証券も多いため、コストの差が気になりにくい方も多いはずです。</p></details>
         <details style="background:white;padding:18px 22px;border:1px solid #E1E5ED;border-radius:12px"><summary style="font-weight:700;color:#1C2A5A;cursor:pointer">比較できる指数はいくつですか？</summary><p style="margin-bottom:0;color:#3C4560">S&amp;P500、日経225、全世界株式、FANG+など、用意された比較対象から最大3つを選択できます。</p></details>
       </div>
     </div>
